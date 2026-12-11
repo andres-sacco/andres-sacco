@@ -44,6 +44,8 @@ That teaching habit turned into books, conference talks, online courses, and a u
 | [Out with the Old, In with the New: A Guide to Application Upkeep](https://www.javaadvent.com/2025/12/out-with-the-old-in-with-the-new.html) | JVM Advent | Dec 2025 | [`out-with-the-old`](https://github.com/andres-sacco/out-with-the-old) |
 | [Code Wizardry: Casting Spells to Fix Bugs](https://javapro.io/2025/09/18/code-wizardry-casting-spells-to-fix-bugs/) | JAVAPRO International | Sep 2025 | [`code-wizardry`](https://github.com/andres-sacco/code-wizardry) |
 | [Events: Love Triangle in Integration Testing](https://www.javaadvent.com/2024/12/events-love-triangle-in-integration-testing.html) | JVM Advent | Dec 2024 | [`events-love-triangle`](https://github.com/andres-sacco/events-love-triangle) |
+| [I See Events Everywhere: Who Will Organize Them?](https://www.javaadvent.com/2023/12/i-see-events-everywhere-who-will-organize-them.html) | JVM Advent | Dec 2023 | — |
+| [Don't Remove the API](https://www.javaadvent.com/2022/12/dont-remove-the-api.html) | JVM Advent | Dec 2022 | — |
 
 More on [Medium](https://sacco-andres.medium.com/) and in the [JAVAPRO author archive](https://javapro.io/author/andressacco/).
 
@@ -77,6 +79,8 @@ Spoken at **JCON · Nerdearla · JConf Peru · Heisenbug · JPoint · JVM Colomb
 
 | Course | Platform | Code |
 |---|---|---|
+| Arquitectura de Software con IA | EDteam | [`edteam-architecture-with-ai`](https://github.com/andres-sacco/edteam-architecture-with-ai) |
+| Modernización de Código Legacy con IA | EDteam | [`edteam-modernize-legacy-code-with-ai`](https://github.com/andres-sacco/edteam-modernize-legacy-code-with-ai) |
 | Microservicios con Java y Spring Boot | EDteam | [`edteam-microservices`](https://github.com/andres-sacco/edteam-microservices) |
 | Pruebas unitarias con Java (JUnit y Mockito) | EDteam | [`edteam-unit-tests`](https://github.com/andres-sacco/edteam-unit-tests) |
 | Pruebas de integración con Java | EDteam | [`edteam-integration-tests`](https://github.com/andres-sacco/edteam-integration-tests) |
