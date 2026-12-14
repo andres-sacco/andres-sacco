@@ -27,6 +27,7 @@ That teaching habit turned into books, conference talks, online courses, and a u
 | Fast Microservices with Kotlin | Manning | — |
 | Beginning Spring Data | Apress | [`apress-spring-data`](https://github.com/andres-sacco/apress-spring-data) |
 | Beginning Scala 3 | Apress | — |
+| Practical Spring LDAP | Apress | [`practical-spring-ldap`](https://github.com/andres-sacco/practical-spring-ldap) |
 | Spring Boot Microservices | Mercury Learning and Information | [`deguyer-spring-boot-microservices`](https://github.com/andres-sacco/deguyer-spring-boot-microservices) |
 
 <b>Technical reviewer</b> — 35+ books for Manning (2018–2025) and Apress (2020–2023)
@@ -38,6 +39,7 @@ That teaching habit turned into books, conference talks, online courses, and a u
 
 | Article | Published in | Date | Code |
 |---|---|---|---|
+| [Modernising Legacy Applications with AI: Investigate, Execute, Validate](https://www.javaadvent.com/2026/12/modernising-legacy-applications-with-ai-investigate-execute-validate.html) | JVM Advent | Dec 2026 | [`modernising-legacy-applications-with-ai`](https://github.com/andres-sacco/modernising-legacy-applications-with-ai) |
 | [Where Is the Logic of My Application?](https://javapro.io/2026/09/22/where-is-the-logic-of-my-application/) | JAVAPRO International | Sep 2026 | [`where-is-the-logic`](https://github.com/andres-sacco/where-is-the-logic) |
 | [Houston, We Have Problems with the Queries](https://javapro.io/2026/01/29/houston-we-have-problems-with-the-queries/) | JAVAPRO International | Jan 2026 | [`houston-problem`](https://github.com/andres-sacco/houston-problem) |
 | [Test Your Test](https://www.javaadvent.com/2025/12/test-your-test.html) | JVM Advent | Dec 2025 | [`testing-your-test`](https://github.com/andres-sacco/testing-your-test) |
