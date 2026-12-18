@@ -2,11 +2,7 @@
 
 **Technical Leader · Author · Speaker · University Professor** — Buenos Aires, Argentina 🇦🇷
 
-[![LinkedIn](https://img.shields.io/static/v1?color=blue&label=LinkedIn&logo=linkedin&logoColor=white&style=for-the-badge&message=Connect)](https://www.linkedin.com/in/saccoandres)
-[![Medium](https://img.shields.io/static/v1?color=black&label=Medium&logo=medium&logoColor=white&style=for-the-badge&message=Follow)](https://sacco-andres.medium.com/)
-[![Twitter](https://img.shields.io/static/v1?color=blue&label=X&logo=x&logoColor=white&style=for-the-badge&message=Follow)](https://twitter.com/adsChosen)
-
-I've been building software since 2007, mostly in **Java** and **Kotlin**. Across every company I've worked at, my focus has been the same: find the technologies and practices that make applications faster, more stable, and easier to test — then teach the rest of the team how to use them.
+I've been building software since 2007, mostly in **Java** and **Kotlin**. At every company I've worked for, my focus has been the same: find the technologies and practices that make applications faster, more stable, and easier to test—then teach the rest of the team how to use them.
 
 That teaching habit turned into books, conference talks, online courses, and a university classroom. Everything you see below has working code in this profile.
 
